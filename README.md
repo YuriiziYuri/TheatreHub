@@ -1,27 +1,27 @@
 # TheatreHub
 
-**TheatreHub** — це інформаційна система для керування театральними процесами.  
-Проєкт розроблено як навчальну систему для автоматизації роботи театру: від створення вистави та розподілу ролей до репетицій, завдань, реквізиту, фінансів, сповіщень, журналу дій і резервного копіювання.
+**TheatreHub** is an information system for managing theatre processes.  
+The project was developed as an educational system for automating a theatre's work: from creating a production and casting roles to rehearsals, tasks, props, finances, notifications, an activity log and backups.
 
-## Мета проєкту
+## Project Goal
 
-Мета TheatreHub — створити єдину систему, у якій адміністрація театру, режисери, актори, постановочна команда та фінансовий менеджер можуть працювати з актуальною інформацією про вистави, репетиції, задачі, покази та підготовку постановок.
+The goal of TheatreHub is to create a single system in which theatre management, directors, actors, the production team and the finance manager can work with up-to-date information about productions, rehearsals, tasks, performances and production preparation.
 
-Система допомагає:
+The system helps to:
 
-- структурувати процес підготовки вистав;
-- керувати акторами, ролями, сценами та репетиціями;
-- контролювати завдання та дедлайни;
-- відстежувати готовність реквізиту, костюмів, гриму, декорацій та обладнання;
-- вести фінансові операції;
-- переглядати календар подій;
-- отримувати сповіщення про важливі зміни;
-- вести журнал дій користувачів;
-- створювати резервні копії бази даних.
+- structure the process of preparing productions;
+- manage actors, roles, scenes and rehearsals;
+- track tasks and deadlines;
+- monitor the readiness of props, costumes, makeup, sets and equipment;
+- keep track of financial transactions;
+- view the event calendar;
+- receive notifications about important changes;
+- keep a log of user actions;
+- create database backups.
 
-## Технології
+## Technologies
 
-Проєкт реалізовано на основі таких технологій:
+The project is built with the following technologies:
 
 - **ASP.NET Core MVC**
 - **C#**
@@ -29,278 +29,279 @@
 - **SQLite**
 - **ASP.NET Core Identity**
 - **Bootstrap**
-- **ClosedXML** для експорту Excel-звітів
+- **ClosedXML** for exporting Excel reports
 - **Razor Views**
 
-## Основні модулі системи
+## Main System Modules
 
-### 1. Вистави
+### 1. Productions
 
-Модуль вистав дозволяє створювати та редагувати театральні постановки, зберігати опис, дату прем’єри, тривалість, статус і плановий бюджет.
+The productions module lets you create and edit theatre productions and store their description, premiere date, duration, status and planned budget.
 
-Для вистави можна додавати:
+A production can have:
 
-- акти;
-- сцени;
-- персонажів;
-- ролі;
-- завдання;
-- постановочні елементи;
-- репетиції;
-- покази;
-- фінансові операції.
+- acts;
+- scenes;
+- characters;
+- roles;
+- tasks;
+- production elements;
+- rehearsals;
+- performances;
+- financial transactions.
 
-### 2. Акти та сцени
+### 2. Acts and Scenes
 
-Система підтримує структурування вистави на акти та сцени.  
-Кожна сцена може мати власний опис, номер, порядок у виставі та пов’язані ролі.
+The system supports structuring a production into acts and scenes.  
+Each scene can have its own description, number, order within the production and linked roles.
 
-### 3. Актори та ролі
+### 3. Actors and Roles
 
-У системі можна вести список акторів, створювати персонажів вистави та призначати акторів на ролі.
+The system lets you maintain a list of actors, create the characters of a production and cast actors in roles.
 
-Підтримуються:
+Supported features:
 
-- основний склад;
-- резервний склад;
-- статуси призначення;
-- історія ролі через призначення акторів.
+- main cast;
+- understudy cast;
+- casting statuses;
+- role history through actor assignments.
 
-### 4. Репетиції
+### 4. Rehearsals
 
-Модуль репетицій дозволяє планувати репетиції для всієї вистави, окремого акту або конкретної сцени.
+The rehearsals module lets you schedule rehearsals for the whole production, a single act or a specific scene.
 
-Для репетиції зберігаються:
+For each rehearsal the following is stored:
 
-- вистава;
-- акт або сцена;
-- зал;
-- дата й час початку;
-- дата й час завершення;
-- статус;
-- учасники;
-- відвідування.
+- production;
+- act or scene;
+- hall;
+- start date and time;
+- end date and time;
+- status;
+- participants;
+- attendance.
 
-Система також перевіряє перетини репетицій за часом і місцем.
+The system also checks rehearsals for overlaps in time and location.
 
-### 5. Календар
+### 5. Calendar
 
-Календар показує заплановані репетиції та дозволяє фільтрувати події за:
+The calendar shows scheduled rehearsals and lets you filter events by:
 
-- датами;
-- виставою;
-- актором;
-- залом.
+- date;
+- production;
+- actor;
+- hall.
 
-Це дає змогу швидко бачити розклад роботи театру.
+This makes it easy to see the theatre's schedule at a glance.
 
-### 6. Завдання
+### 6. Tasks
 
-Модуль завдань використовується для організації роботи над виставами.
+The tasks module is used to organise work on productions.
 
-Завдання можуть бути пов’язані з:
+Tasks can be linked to:
 
-- виставою;
-- актом;
-- сценою;
-- відповідальним користувачем;
-- дедлайном;
-- пріоритетом;
-- статусом виконання.
+- a production;
+- an act;
+- a scene;
+- a responsible user;
+- a deadline;
+- a priority;
+- a completion status.
 
-Також підтримуються коментарі до завдань.
+Task comments are also supported.
 
-### 7. Постановочні елементи
+### 7. Production Elements
 
-Система дозволяє контролювати підготовку:
+The system lets you track the preparation of:
 
-- реквізиту;
-- костюмів;
-- гриму;
-- декорацій;
-- обладнання;
-- інших елементів постановки.
+- props;
+- costumes;
+- makeup;
+- sets;
+- equipment;
+- other production elements.
 
-Для кожного елемента можна вказати статус, відповідального, дедлайн і зв’язок із виставою, актом або сценою.
+For each element you can set a status, a responsible person, a deadline and a link to a production, act or scene.
 
-### 8. Контроль готовності вистави
+### 8. Production Readiness Check
 
-Для кожної вистави можна переглядати загальний стан підготовки:
+For each production you can view the overall state of preparation:
 
-- чи всі ролі мають акторів;
-- чи є відкриті завдання;
-- чи є проблемні постановочні елементи;
-- чи заплановані репетиції;
-- які елементи ще потребують уваги.
+- whether all roles have actors;
+- whether there are open tasks;
+- whether there are problematic production elements;
+- whether rehearsals are scheduled;
+- which elements still need attention.
 
-Цей модуль допомагає швидко оцінити, наскільки вистава готова до прем’єри або показу.
+This module helps quickly assess how ready a production is for its premiere or a performance.
 
-### 9. Покази вистав
+### 9. Performances
 
-Модуль показів дозволяє планувати конкретні виступи.
+The performances module lets you schedule specific shows.
 
-Для показу можна вказати:
+For a performance you can specify:
 
-- виставу;
-- дату й час;
-- зал;
-- тип показу;
-- статус;
-- очікувану кількість глядачів;
-- примітки.
+- the production;
+- date and time;
+- hall;
+- performance type;
+- status;
+- expected audience size;
+- notes.
 
-### 10. Фінанси
+### 10. Finances
 
-Фінансовий модуль дозволяє вести облік доходів і витрат.
+The finance module lets you keep track of income and expenses.
 
-Підтримуються:
+Supported features:
 
-- планові суми;
-- фактичні суми;
-- категорії операцій;
-- статуси операцій;
-- прив’язка до вистави, показу або постановочного елемента;
-- автоматичний розрахунок доходу за кількістю глядачів і ціною квитка.
+- planned amounts;
+- actual amounts;
+- transaction categories;
+- transaction statuses;
+- linking to a production, performance or production element;
+- automatic income calculation based on audience size and ticket price.
 
-Також реалізовано фінансовий підсумок на Dashboard.
+A financial summary is also shown on the Dashboard.
 
-### 11. Excel-експорт
+### 11. Excel Export
 
-У системі реалізовано експорт даних у Excel:
+The system supports exporting data to Excel:
 
-- експорт журналу дій користувачів;
-- експорт фінансових операцій.
+- export of the user activity log;
+- export of financial transactions.
 
-Експорт враховує активні фільтри на сторінках.
+The export respects the active filters on each page.
 
-### 12. Сповіщення
+### 12. Notifications
 
-Система формує сповіщення про важливі події та проблеми:
+The system generates notifications about important events and issues:
 
-- наближення репетицій;
-- прострочені завдання;
-- проблемні постановочні елементи;
-- фінансові події;
-- стан готовності вистав.
+- upcoming rehearsals;
+- overdue tasks;
+- problematic production elements;
+- financial events;
+- production readiness status.
 
-Користувач може переглядати сповіщення та позначати їх як прочитані.
+Users can view notifications and mark them as read.
 
-### 13. Журнал дій користувачів
+### 13. User Activity Log
 
-TheatreHub веде журнал важливих дій користувачів.
+TheatreHub keeps a log of important user actions.
 
-У журналі можуть фіксуватися:
+The log can record:
 
-- створення записів;
-- редагування;
-- видалення;
-- зміна статусів;
-- створення резервної копії.
+- record creation;
+- editing;
+- deletion;
+- status changes;
+- backup creation.
 
-Це підвищує прозорість роботи системи та допомагає відстежувати зміни.
+This makes the system's work more transparent and helps track changes.
 
-### 14. Резервне копіювання
+### 14. Backups
 
-Система підтримує створення резервної копії бази даних SQLite.
+The system supports creating backups of the SQLite database.
 
-Адміністратор або генеральний директор може завантажити `.zip`-архів із поточною копією бази даних.
+An administrator or the general director can download a `.zip` archive with the current copy of the database.
 
 ### 15. Dashboard
 
-Головна сторінка системи працює як панель керування.
+The system's home page works as a control panel.
 
-На Dashboard відображаються:
+The Dashboard shows:
 
-- загальна кількість вистав;
-- кількість вистав у підготовці;
-- кількість акторів;
-- найближчі репетиції;
-- відкриті, прострочені та критичні завдання;
-- проблемні постановочні елементи;
-- фінансовий підсумок;
-- вистави, які потребують уваги;
-- останні дії користувачів;
-- швидкі переходи до основних розділів.
+- the total number of productions;
+- the number of productions in preparation;
+- the number of actors;
+- upcoming rehearsals;
+- open, overdue and critical tasks;
+- problematic production elements;
+- a financial summary;
+- productions that need attention;
+- recent user actions;
+- quick links to the main sections.
 
-## Ролі користувачів
+## User Roles
 
-У системі реалізовано рольову модель доступу.
+The system implements role-based access control.
 
-Основні ролі:
+Main roles:
 
-- **SystemAdmin** — повне адміністрування системи;
-- **GeneralDirector** — керування основними процесами театру;
-- **StageDirector** — робота з виставами, репетиціями та підготовкою;
-- **AssistantDirector** — допомога в організації репетицій і завдань;
-- **Playwright** — робота зі сценарною та драматургічною частиною;
-- **Actor** — перегляд інформації, пов’язаної з участю у виставах;
-- **ProductionStaff** — робота з реквізитом, костюмами, гримом і декораціями;
-- **FinanceManager** — робота з фінансами.
+- **SystemAdmin** вЂ” full system administration;
+- **GeneralDirector** вЂ” management of the theatre's main processes;
+- **StageDirector** вЂ” work with productions, rehearsals and preparation;
+- **AssistantDirector** вЂ” help with organising rehearsals and tasks;
+- **Playwright** вЂ” work on the script and dramaturgy;
+- **Actor** вЂ” viewing information related to their participation in productions;
+- **ProductionStaff** вЂ” work with props, costumes, makeup and sets;
+- **FinanceManager** вЂ” work with finances.
 
-Доступ до функцій залежить від ролі користувача.
+Access to features depends on the user's role.
 
-## Тестові облікові записи
+## Test Accounts
 
-Для перевірки рольової моделі в системі створено тестові облікові записи:
+The following test accounts are created to try out the role model:
 
-| Користувач | Email | Посада | Роль | Пароль |
+| User | Email | Position | Role | Password |
 |---|---|---|---|---|
-| Актор | `actor@theatrehub.local` | актор | `Actor` | `123456` |
-| Директор | `general_director@theatrehub.local` | художній керівник / директор театру | `GeneralDirector` | `123456` |
-| Драматург | `playwright@theatrehub.local` | драматург | `Playwright` | `123456` |
-| Помічник режисера | `assistant_director@theatrehub.local` | помічник режисера | `AssistantDirector` | `123456` |
-| Постановочна група | `production_staff@theatrehub.local` | костюмер | `ProductionStaff` | `123456` |
-| Режисер | `stage_director@theatrehub.local` | режисер | `StageDirector` | `123456` |
-| Системний адміністратор | `admin@theatrehub.local` | адміністратор системи | `SystemAdmin` | `Admin123` |
-| Фінансовий менеджер | `finance_manager@theatrehub.local` | фінансовий менеджер | `FinanceManager` | `123456` |
+| Actor | `actor@theatrehub.local` | actor | `Actor` | `123456` |
+| Director | `general_director@theatrehub.local` | artistic director / theatre director | `GeneralDirector` | `123456` |
+| Playwright | `playwright@theatrehub.local` | playwright | `Playwright` | `123456` |
+| Assistant Director | `assistant_director@theatrehub.local` | assistant director | `AssistantDirector` | `123456` |
+| Production Team | `production_staff@theatrehub.local` | costume designer | `ProductionStaff` | `123456` |
+| Stage Director | `stage_director@theatrehub.local` | stage director | `StageDirector` | `123456` |
+| System Administrator | `admin@theatrehub.local` | system administrator | `SystemAdmin` | `Admin123` |
+| Finance Manager | `finance_manager@theatrehub.local` | finance manager | `FinanceManager` | `123456` |
 
-> Облікові записи призначені для локального запуску та демонстрації навчального проєкту. Перед публічним розгортанням паролі потрібно змінити.
+> These accounts are intended for running locally and demonstrating the educational project. Change the passwords before any public deployment.
 
-## Політика користування
+## Terms of Use
 
-У системі є окрема сторінка політики користування.  
-Вона описує:
+The system has a separate Terms of Use page.  
+It describes:
 
-- призначення TheatreHub;
-- ролі користувачів;
-- типи даних, які зберігаються;
-- журнал дій;
-- резервне копіювання;
-- відповідальність користувачів;
-- навчальний характер проєкту.
+- the purpose of TheatreHub;
+- user roles;
+- the types of data stored;
+- the activity log;
+- backups;
+- user responsibilities;
+- the educational nature of the project.
 
-## Глядацька частина
+## Audience Section
 
-На поточному етапі TheatreHub орієнтований насамперед на внутрішнє керування театром.
+At this stage TheatreHub is focused primarily on the internal management of the theatre.
 
-У майбутньому планується додати окрему глядацьку частину, яка дозволить відвідувачам переглядати публічну інформацію про театр і вистави.
+A separate audience-facing section is planned for the future, allowing visitors to view public information about the theatre and its productions.
 
-Планований функціонал глядацької частини:
+Planned audience features:
 
-- публічний список вистав;
-- сторінка окремої вистави;
-- опис вистави;
-- дата прем’єри;
-- тривалість;
-- акторський склад;
-- майбутні покази;
-- інформація про зал або локацію;
-- можливість перегляду історії ролей;
-- потенційно — бронювання або купівля квитків у майбутньому.
+- a public list of productions;
+- a page for each production;
+- a production description;
+- the premiere date;
+- the duration;
+- the cast;
+- upcoming performances;
+- information about the hall or venue;
+- the ability to view role history;
+- potentially, booking or buying tickets in the future.
 
-Глядацька частина буде відокремлена від внутрішньої адміністративної частини системи.  
-Внутрішні дані, фінанси, завдання, журнал дій і службова інформація не будуть доступні публічним користувачам.
+The audience section will be separated from the internal administrative part of the system.  
+Internal data, finances, tasks, the activity log and staff information will not be available to public users.
 
-## Структура проєкту
+## Project Structure
 
-Основні частини проєкту:
+Main parts of the project:
 
 ```text
-Controllers/        Контролери MVC
-Models/             Основні моделі бази даних
-ViewModels/         Моделі для представлення даних у Views
-Views/              Razor-сторінки
-Data/               ApplicationDbContext і налаштування бази
-Services/           Сервіси сповіщень, журналу дій та іншої логіки
-Constants/          Ролі, політики доступу та системні константи
-wwwroot/            CSS, JS та статичні файли
+Controllers/        MVC controllers
+Models/             Main database models
+ViewModels/         Models for presenting data in Views
+Views/              Razor pages
+Data/               ApplicationDbContext and database configuration
+Services/           Notification, activity log and other logic services
+Constants/          Roles, access policies and system constants
+wwwroot/            CSS, JS and static files
+```
